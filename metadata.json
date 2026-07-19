@@ -1,0 +1,6 @@
+{
+  "name": "باني الحواسيب",
+  "description": "تطبيق تفاعلي احترافي لبناء وتجميع أجهزة الكمبيوتر الشخصية المتوافقة مع تقدير أداء الألعاب واستهلاك الطاقة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
